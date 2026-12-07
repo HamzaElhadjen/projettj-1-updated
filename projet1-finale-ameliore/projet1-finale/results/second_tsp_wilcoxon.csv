@@ -1,0 +1,3 @@
+problem,comparison,n_pairs,wilcoxon_statistic,p_raw,median_paired_difference_game_minus_reference,A12_game_better_lower_is_better,p_holm,significant_holm_alpha_0_05
+tsp20_alt,game_vs_fixed,30,206.0,0.5978077705949545,3.504852249680681,0.43333333333333335,1.0,0
+tsp20_alt,game_vs_roulette,30,202.0,0.5425279382616282,2.983193086096435,0.4666666666666667,1.0,0
